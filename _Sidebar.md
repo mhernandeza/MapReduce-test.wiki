@@ -1,0 +1,4 @@
+- Home
+- Set up single node Hadoop cluster.
+- Interact with the HDFS.
+- Write your own Java MapReduce implementation.
