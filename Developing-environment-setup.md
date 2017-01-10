@@ -44,7 +44,7 @@ You can follow the [tutorial][8] provided by Hortonworks on how to set up the VM
 1. The downloaded file has an *.ovf* extension. Change this to *.ova* before importing the appliance into the VirtualBox.
 2. **Check the settings before running the VM.** By default, the download includes 4 CPUs and 8192 MB of RAM. These settings can't surpass your actual machine capabilities. Otherwise, you'll spend a lot of time trying to force quit the VM.
 
-Run the VM, you'll realise it does not contain any sort of UI, simply open a browser and go to http://127.0.0.1:8888 . Allow pop-ups from this address and go to *Launch Dashboard*. This will open two windows, an Ambari sign-in interface (don't worry, you're not supposed to know what Ambari is or how to sign in) and a Hadoop Tutorial.
+Run the VM, you'll realise it does not contain any sort of UI, simply open a browser and go to http://127.0.0.1:8888. Allow pop-ups from this address and go to *Launch Dashboard*. This will open two windows, an Ambari sign-in interface (don't worry, you're not supposed to know what Ambari is or how to sign in) and a Hadoop Tutorial.
 
 At this point, I highly recommend doing the Learning the ropes of the Hortonworks Sandbox [tutorial][12], instead of the tutorial the previous stage opens. I will describe what I found useful from this tutorial next. If you want to look at it into detail you can begin in point *1.4 Multiple ways to execute terminal commands*. 
 
@@ -82,8 +82,10 @@ Explore a bit around the files and directories contained in the VM. A very usefu
 This might seem like something really simple but you will be using it a lot to transfer the applications you write to test them in the VM. 
 
 #### Dashboard
-Explore the dashboard.
-Start playing.
+
+Now you can log-in to the dashboard provided by Hortonworks. Open your browser and go to http://127.0.0.1:8080. Sign in as **admin** user with the password you previously changed using the terminal. You should get redirected to the Your Views section of the Ambari Dashboard (http://127.0.0.1:8080/#/main/views). Overall, feel free to explore the complete dashboard. Hortonworks provides views for multiple tools that work alongside Hadoop such as Hive, Pig, or Storm. Although they are useful they are outside of the scope of this wiki. Here we will focus on the **Files View**, click on it to familiarise yourself with the UI (http://127.0.0.1:8080/#/main/views/FILES/1.0.0/AUTO_FILES_INSTANCE). It is quite simple and straightforward, which in this case is good. This UI will let you create files or directories within the Hadoop Distributed File System (HDFS). Remember, the HDFS is the module used by Hadoop to distribute the data it stores and it is completely different from your VM local storage, which is also completely different from your machine's local storage. Any file that needs to be processed using any of the tools provided by Hortonworks needs to be stored in the HDFS, hence its importance. Let that sink in for a moment.
+
+In the next post, we will discuss into further detail how to interact with the HDFS to transfer files stored on the VM using the terminal command.  
 
 [8]:http://hortonworks.com/hadoop-tutorial/hortonworks-sandbox-guide/#section_2
 [9]:https://www.virtualbox.org/wiki/Downloads
