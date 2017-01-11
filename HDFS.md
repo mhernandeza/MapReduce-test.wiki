@@ -26,6 +26,6 @@ Once you are connected you will be able to explore the files contained on the HD
 
 I also recommend [this][3] tutorial to go through the most useful/common shell commands to work with the HDFS.
 
-[1]:#
+[1]:https://github.com/mhernandeza/MapReduce-test/wiki/MapReduce
 [2]:https://hadoop.apache.org/docs/r2.7.1/hadoop-project-dist/hadoop-common/FileSystemShell.html
 [3]:http://hortonworks.com/hadoop-tutorial/using-commandline-manage-files-hdfs/
