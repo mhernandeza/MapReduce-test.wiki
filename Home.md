@@ -26,4 +26,4 @@ Overall, Hadoop is a good solution for applications that need to store and proce
 
 [1]: https://github.com/mhernandeza/MapReduce-test/wiki/Developing-environment-setup
 [2]: https://github.com/mhernandeza/MapReduce-test/wiki/HDFS
-[3]:
+[3]: https://github.com/mhernandeza/MapReduce-test/wiki/MapReduce
