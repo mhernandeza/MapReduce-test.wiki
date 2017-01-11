@@ -1,4 +1,4 @@
 - [Home](https://github.com/mhernandeza/MapReduce-test/wiki).
-- Set up single node Hadoop cluster.
-- Interact with the HDFS.
-- Write your own Java MapReduce implementation.
+- [Set up single node Hadoop cluster.](https://github.com/mhernandeza/MapReduce-test/wiki/Developing-environment-setup)
+- [Interact with the HDFS.](https://github.com/mhernandeza/MapReduce-test/wiki/HDFS)
+- [Write your own Java MapReduce implementation.]()
