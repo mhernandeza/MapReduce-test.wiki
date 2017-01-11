@@ -20,6 +20,10 @@ However, replicating information becomes an obstacle for data processing since m
 Overall, Hadoop is a good solution for applications that need to store and process big batches of data on a regular basis. Of course, it is not the only solution for this kind of scenario, but it is an enterprise-ready, open source option that is worth knowing of. Furthermore, and as it was already mentioned, this software is part of the Apache Software Foundation. Therefore, multiple open source tools have been developed to work in coordination with Hadoop. These tools might be of great value for the people processing the data, the people maintaining the data storage structure or the people maintaining the processing algorithms (that would probably be you).
 
 ### Are you interested in learning more?
-- Setting up a single node Hadoop cluster using the Hortonworks Sandbox.
-- Interacting with the HDFS via the console and the Hortonworks Sandbox dashboard.
-- Developing your own Java implementation of a MapReduce job and running it using the Hortonworks Sandbox.
+- [Setting up a single node Hadoop cluster using the Hortonworks Sandbox.][1]
+- [Interacting with the HDFS via the console and the Hortonworks Sandbox dashboard.][2]
+- [Developing your own Java implementation of a MapReduce job and running it using the Hortonworks Sandbox.][3]
+
+[1]: https://github.com/mhernandeza/MapReduce-test/wiki/Developing-environment-setup
+[2]: https://github.com/mhernandeza/MapReduce-test/wiki/HDFS
+[3]:
